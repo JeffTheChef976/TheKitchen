@@ -1,1 +1,36 @@
+MADE WITH GEMENI
 
+## 1. What We "Collect"
+By letting **Rindou DiGiovanni** sit in your server, you consent to us collecting:
+- Every message you sent, edited, or tried to pretend never happened.
+- Your typing indicators (we know you're hesitating).
+- Your server's reaction emojis, ranked from most embarrassing to least.
+- Vibes, aura, and an estimated credit score based solely on your command history.
+
+## 2. How We Use Your Data
+We use your data to:
+- Keep **Rindou DiGiovanni** running on a machine that sounds like a jet engine.
+- Build a dossier on who actually reads the rules channel.
+- Generate targeted memes exclusively for our group chat.
+- Feed a "neural net" consisting of three `if/else` statements and a raccoon.
+
+## 3. Sharing & Selling Data
+Do we sell your data? No, that would imply someone offered money. We *do*, however, trade it for favors, snacks, or a slightly better spot in the Discord API rate-limit queue.
+
+## 4. Storage & Security
+Your data is stored in:
+- A plaintext `.txt` file named `DO_NOT_OPEN_FINAL_2.txt`.
+- Sticky notes stuck to a monitor in an undisclosed location.
+- The cloud (specifically, whichever cloud was cheapest at 2:00 AM).
+
+## 5. Your Rights (GDPR / CCPA / Wishful Thinking)
+You have the right to:
+- Ask us to delete your data, after which we will reply "k" and move it to a folder called `archive_maybe`.
+- Opt out by leaving every server **Rindou DiGiovanni** is in and changing your name to "Ghost".
+
+## 6. Changes to This Policy
+We can rewrite this policy whenever the mood strikes. If you dislike the new version, you can take it up with the raccoon.
+
+---
+
+*Privacy inquiries, subpoenas, or bribe offers: `definitely-not-a-burner-email@void.null`.*
